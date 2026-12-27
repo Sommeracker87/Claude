@@ -3,5 +3,13 @@
   "owner": {
     "name": "Sommeracker87"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers"
+      }
+    }
+  ]
 }
